@@ -1,0 +1,8 @@
+[Unit]
+Description=My first test unit file
+
+[Service]
+ExecStart=/home/user/script.sh
+
+[Install]
+WantedBy=multi-user.target
